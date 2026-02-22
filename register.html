@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Crear Cuenta</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+      color: #e0e0e0;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      border: 1px solid rgba(67, 135, 244, 0.4);
+      border-radius: 15px;
+      box-shadow: 0 15px 50px rgba(67, 135, 244, 0.2);
+    }
+
+    h4 {
+      color: #80b1ff;
+      font-weight: 600;
+    }
+
+    .form-control {
+    background: linear-gradient(135deg, rgba(22, 33, 62, 0.8) 0%, rgba(26, 26, 46, 0.8) 100%);
+    border: 1.5px solid rgba(67, 135, 244, 0.4);
+    color: #e0e0e0;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+  }
+
+  .form-control:focus {
+    background: linear-gradient(135deg, rgba(22, 33, 62, 1) 0%, rgba(26, 26, 46, 1) 100%);
+    border-color: #4387f4;
+    color: #e0e0e0;
+  }
+
+  .form-control::placeholder {
+    color: #9099a8 !important;
+  }
+
+  .btn-success {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    border: none;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+  }
+
+  .btn-success:hover {
+    background: linear-gradient(135deg, #58d68d 0%, #3fb577 100%);
+    box-shadow: 0 12px 30px rgba(46, 204, 113, 0.5);
+    transform: translateY(-3px);
+  }
+
+  .btn-success:active {
+    transform: translateY(-1px);
+  }
+
+  .btn-outline-secondary {
+    color: #80b1ff;
+    border: 1.5px solid #80b1ff;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+  }
+
+  .btn-outline-secondary:hover {
+    background: #4387f4;
+    border-color: #4387f4;
+    color: white;
+    box-shadow: 0 12px 30px rgba(67, 135, 244, 0.5);
+    transform: translateY(-3px);
+  }
+
+  .btn-outline-secondary:active {
+    transform: translateY(-1px);
+  }
+
+  .alert {
+    background: linear-gradient(135deg, #2d2d4a 0%, #1e3a5f 100%);
+    border: 1px solid rgba(128, 177, 255, 0.3);
+    color: #80b1ff;
+    border-radius: 10px;
+  }
+
+  .alert-danger {
+    background: linear-gradient(135deg, #2d1216 0%, #3e1922 100%);
+    border: 1px solid rgba(255, 71, 87, 0.4);
+    color: #ff8a96;
+    border-radius: 10px;
+  }
+  </style>
+</head>
+<body class="bg-dark d-flex justify-content-center align-items-center vh-100">
+
+<div class="card p-4 shadow" style="width: 350px;">
+  <h4 class="text-center mb-3">Crear Cuenta</h4>
+
+  <input type="text" id="newUsername" class="form-control mb-2" placeholder="Usuario">
+  <input type="password" id="newPassword" class="form-control mb-3" placeholder="Contraseña">
+
+  <button class="btn btn-success w-100 mb-2" onclick="register()">
+    Registrarse
+  </button>
+
+  <button class="btn btn-outline-secondary w-100" onclick="volverLogin()">
+    Volver
+  </button>
+
+  <div id="mensaje" class="alert mt-3 d-none"></div>
+</div>
+
+<script src="aut.js"></script>
+</body>
+</html>
